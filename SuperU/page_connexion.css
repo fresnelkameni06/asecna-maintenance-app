@@ -1,0 +1,255 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    overflow-x:hidden;
+}
+.picture {
+    background-image: url('aircraft1.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 65%;
+  }
+
+
+
+
+
+.logo_de_Universe
+{
+  width: 70px;
+  height: 0%;
+}
+.logo
+{
+  display: inline-block; 
+}
+.titre_site
+{
+  font-family: Candara;
+  font-size: 45px;
+  color: rgb(6, 71, 93);
+  font-weight:bold;
+}
+.logo_de_Universe , header h1
+{
+  display: inline-block;
+  margin-top: 0px;
+  margin-bottom: 0%;
+}
+
+.banniere_image h1
+{
+  display: block;
+  text-align: left;
+  position: relative;
+  left: 250px;
+  top:300px;
+  color:rgb(8, 100, 131);
+  font-family: Microsoft YaHei;
+ 
+}
+.titre_banniere
+{
+  font-size: 50px;
+  font-weight: bold;
+
+}
+.slogan
+{
+  font-weight: bold;
+  font-size: 40px;
+  margin-top: 10px;
+}
+/* CONTENT */
+.container {
+  display: flex;
+  flex-direction: column;
+  
+  position: relative;
+  left: 150px;
+  top: 100px;
+  min-height: calc(100vh - 100px);
+}
+
+/* Animation d'apparition du formulaire */
+form {
+  width: 380px;
+  margin: 0 auto;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: transform 0.3s, box-shadow 0.3s, opacity 0.8s ease-in-out;
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+/* Effet d'animation au survol */
+form:hover {
+  transform: rotateY(5deg);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Animation Fade In */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Styling des champs */
+.form-group {
+  position: relative;
+  margin: 24px 0;
+}
+
+.form-group input {
+  width: 75%;
+  padding: 12px 15px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: 3px solid transparent;
+  background-color: transparent;
+  color: black;
+  transition: all 0.3s ease-in-out;
+  outline: none;
+  background-clip: padding-box;
+}
+
+/* Bordure animée avec dégradé coloré */
+.form-group input {
+  background-image: linear-gradient(white, white), 
+                    linear-gradient();
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+/* Effet Glow et expansion au focus */
+.form-group input:focus {
+  border: 3px solid transparent;
+  box-shadow: 0px 0px 15px lightblue;
+    transform: scale(1.05);
+}
+
+/* Placeholder caché */
+.form-group input::placeholder {
+  color: transparent;
+}
+
+/* Label flottant avec animation */
+.form-group .form-label {
+  position: absolute;
+  top: 12px;
+  left: 15px;
+  font-size: 16px;
+  color: #6c757d;
+  pointer-events: none;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Effet du label flottant */
+.form-group input:focus + .form-label,
+.form-group input:not(:placeholder-shown) + .form-label {
+  transform: translateY(-30px);
+  font-size: 14px;
+  background-color: rgb(28, 115, 144);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 5px;
+}
+
+/* Bouton stylisé */
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  background:rgb(8, 100, 131);
+  
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Effet Glow sur le bouton */
+button:hover {
+  box-shadow: 0px 0px 15px lightblue;
+    transform: scale(1.05);
+}
+
+/* Correction du lien dans le bouton */
+.valid {
+  text-decoration: none;
+  color: lightblue;
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+
+.valid:active {
+  color: black;
+}
+
+
+
+
+/*FOOTER*/
+
+.information{ 
+  margin-top: 100px;
+  display: flex;
+  align-items: center;
+  padding-left: 500px;
+  background-color: rgb(13, 102, 132);
+}
+
+.information p{
+  font-size: 25px;
+  color: ;
+  align-items: center;
+  justify-content: center;
+}
+.information h3{
+  font-size: 25px;
+  font-weight:bold;
+  align-items: center;
+  justify-content: center;
+  
+}
+.retrouvez_nous{
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
